@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+data/raw/*.csv
+data/processed/*.parquet
+data/processed/*.csv
+data/graph/*.graphml
+outputs/models/*.joblib
+outputs/models/*.pkl
+*.log
