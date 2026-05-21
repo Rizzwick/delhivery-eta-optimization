@@ -231,9 +231,3 @@ Full write-up: [outputs/reports/strategy_memo.md](outputs/reports/strategy_memo.
 - Node2Vec is transductive — facilities new in production need a fallback
   (currently the training-set mean embedding).
 
----
-
-## License & attribution
-
-Built for the IIT Guwahati Consulting & Analytics Club hackathon, following the
-blueprint in `DELHIVERY_PROJECT_PLAN.md` (in the repo root above this folder).
